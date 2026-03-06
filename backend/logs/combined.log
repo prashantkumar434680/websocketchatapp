@@ -1,0 +1,48 @@
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T07:33:41.171Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T07:36:32.483Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T07:36:44.893Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T07:39:39.926Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T07:41:45.152Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T10:20:55.624Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T10:26:37.902Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:28:32.824Z"}
+{"level":"info","message":"Message sent in room d0fa3464-1951-49c6-a834-094169d9874e by prashant","service":"chat-app","timestamp":"2026-03-06T10:28:53.312Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:29:06.904Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:29:26.810Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:29:35.534Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:30:01.179Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:30:06.164Z"}
+{"level":"info","message":"Message sent in room d0fa3464-1951-49c6-a834-094169d9874e by prashant","service":"chat-app","timestamp":"2026-03-06T10:30:27.356Z"}
+{"level":"info","message":"Message sent in room d0fa3464-1951-49c6-a834-094169d9874e by prashant","service":"chat-app","timestamp":"2026-03-06T10:30:53.886Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:37:34.071Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T10:41:03.380Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:41:07.028Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:41:10.530Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:41:32.691Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:42:59.247Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:44:22.969Z"}
+{"level":"info","message":"Message sent in room d0fa3464-1951-49c6-a834-094169d9874e by prashant","service":"chat-app","timestamp":"2026-03-06T10:44:29.024Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:45:09.832Z"}
+{"level":"info","message":"Message sent in room 313b7784-006c-4ede-b4ba-9d98542fac3e by prashant","service":"chat-app","timestamp":"2026-03-06T10:45:21.398Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:45:38.767Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:45:41.001Z"}
+{"level":"info","message":"Message sent in room 313b7784-006c-4ede-b4ba-9d98542fac3e by prashant","service":"chat-app","timestamp":"2026-03-06T10:45:45.774Z"}
+{"level":"info","message":"User connected: Rahul (69aaad2db3b010d3bc040b69)","service":"chat-app","timestamp":"2026-03-06T10:48:42.332Z"}
+{"level":"info","message":"User Rahul joined room dd2c2281-d922-4357-b0f3-94b86b43f70d","service":"chat-app","timestamp":"2026-03-06T10:48:43.245Z"}
+{"level":"info","message":"Message sent in room dd2c2281-d922-4357-b0f3-94b86b43f70d by Rahul","service":"chat-app","timestamp":"2026-03-06T10:48:58.039Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T10:59:21.763Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:59:23.003Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:59:23.316Z"}
+{"level":"info","message":"User connected: Rahul (69aaad2db3b010d3bc040b69)","service":"chat-app","timestamp":"2026-03-06T10:59:25.621Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:59:33.159Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:59:33.903Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T10:59:44.165Z"}
+{"level":"info","message":"User disconnected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T11:00:08.165Z"}
+{"level":"info","message":"User disconnected: Rahul (69aaad2db3b010d3bc040b69)","service":"chat-app","timestamp":"2026-03-06T11:02:23.382Z"}
+{"level":"info","message":"User connected: Rahul (69aaad2db3b010d3bc040b69)","service":"chat-app","timestamp":"2026-03-06T11:02:23.493Z"}
+{"level":"info","message":"User disconnected: Rahul (69aaad2db3b010d3bc040b69)","service":"chat-app","timestamp":"2026-03-06T11:02:47.482Z"}
+{"level":"info","message":"Server running on port 5000","service":"chat-app","timestamp":"2026-03-06T11:12:24.590Z"}
+{"level":"info","message":"User connected: prashant (69aaabeeb3b010d3bc040b01)","service":"chat-app","timestamp":"2026-03-06T11:13:01.747Z"}
+{"level":"info","message":"User prashant joined room d0fa3464-1951-49c6-a834-094169d9874e","service":"chat-app","timestamp":"2026-03-06T11:13:03.374Z"}
+{"level":"info","message":"User connected: Rahul (69aaad2db3b010d3bc040b69)","service":"chat-app","timestamp":"2026-03-06T11:15:12.987Z"}
+{"level":"info","message":"User disconnected: Rahul (69aaad2db3b010d3bc040b69)","service":"chat-app","timestamp":"2026-03-06T11:15:27.411Z"}
